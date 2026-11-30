@@ -7,6 +7,7 @@ from fastapi.staticfiles import StaticFiles
 
 from .exports import evidence_json, outcomes_jsonl, shortlist_csv
 from .pipeline import cases, execute, replay
+from .schedule_pipeline import schedule_cases, schedule_execute, schedule_replay
 from .work_order import CODE, MODULES, PROJECT, ROLE, UI
 
 app = FastAPI(title=PROJECT, summary=ROLE, docs_url=None, redoc_url=None)
@@ -82,6 +83,30 @@ def download(case_key: str, kind: str, query: Annotated[str | None, Query(max_le
     return Response(converter(report), media_type=mime, headers={'Content-Disposition': f'attachment; filename="{name}"'})
 
 
+@app.get('/api/schedule/cases')
+def list_schedule_cases():
+    return [{'key': key, 'name': sample['name'], 'season': sample.get('season'),
+             'orders': len(sample['orders'])} for key, sample in schedule_cases().items()]
+
+
+@app.get('/api/schedule/replay/{case_key}')
+def schedule_replay_request(case_key: str):
+    try:
+        return schedule_replay(case_key)
+    except (KeyError, ValueError, TypeError) as error:
+        raise request_error(error) from error
+
+
+@app.post('/api/schedule/run')
+def schedule_live_request(batch: Annotated[dict, Body()]):
+    try:
+        return schedule_execute(batch)
+    except KeyError as error:
+        raise HTTPException(422, '缺少必要业务字段：' + str(error.args[0])) from error
+    except (ValueError, TypeError, OverflowError, ArithmeticError) as error:
+        raise request_error(error) from error
+
+
 @app.get('/docs', response_class=PlainTextResponse, include_in_schema=False)
 def docs(request: Request):
     origin = str(request.base_url).rstrip('/')
@@ -90,6 +115,13 @@ def docs(request: Request):
         examples.append('GET         ' + origin + route)
     examples.extend(('', 'POST        ' + origin + '/api/run', '            完整案例 JSON', '', '业务模块'))
     examples.extend(f'GET         {origin}/api/module/{key}  {meta["label"]}' for key, meta in MODULES.items())
+    examples.extend(('', '同季打样排程（共享授权额度）',
+                     f'GET         {origin}/api/schedule/cases',
+                     f'GET         {origin}/api/schedule/replay/normal',
+                     f'GET         {origin}/api/schedule/replay/edge',
+                     f'GET         {origin}/api/schedule/replay/empty',
+                     f'POST        {origin}/api/schedule/run',
+                     '            完整排程批次 JSON（orders/licenses/dispatched）'))
     return '\n'.join(examples) + '\n'
 
 

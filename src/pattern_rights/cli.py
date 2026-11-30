@@ -5,7 +5,10 @@ import sys
 
 from .exports import evidence_json, outcomes_jsonl, shortlist_csv
 from .pipeline import cases, execute, replay
+from .schedule_pipeline import schedule_cases, schedule_execute, schedule_replay
 from .work_order import MODULES, PROJECT
+
+SCHEDULE_CASES = ('normal', 'edge', 'empty')
 
 
 def parser():
@@ -25,6 +28,11 @@ def parser():
     export = commands.add_parser('export', help='导出候选或来源证据')
     export.add_argument('case', choices=('normal', 'edge', 'empty'))
     export.add_argument('--format', choices=('csv', 'json', 'jsonl'), default='json')
+    commands.add_parser('schedule-cases', help='列出同季打样排程批次')
+    plan = commands.add_parser('schedule', help='回放同季打样排程批次')
+    plan.add_argument('case', choices=SCHEDULE_CASES)
+    schedule_run_cmd = commands.add_parser('schedule-run', help='执行本地排程批次 JSON，- 表示标准输入')
+    schedule_run_cmd.add_argument('file')
     return root
 
 
@@ -47,6 +55,13 @@ def main(argv=None):
             formats = {'csv': shortlist_csv, 'json': evidence_json, 'jsonl': outcomes_jsonl}
             sys.stdout.write(formats[arguments.format](replay(arguments.case)))
             return
+        case 'schedule-cases':
+            output = {key: row['name'] for key, row in schedule_cases().items()}
+        case 'schedule':
+            output = schedule_replay(arguments.case)
+        case 'schedule-run':
+            raw = sys.stdin.read() if arguments.file == '-' else Path(arguments.file).read_text(encoding='utf-8')
+            output = schedule_execute(json.loads(raw))
     print(json.dumps(output, ensure_ascii=False, allow_nan=False, indent=2))
 
 
