@@ -1,0 +1,782 @@
+{
+  "normal": {
+    "name": "华东门店节庆织物打样",
+    "query": "麦穗",
+    "brief": {
+      "work_id": "PAT-9211",
+      "as_of": "2026-11-27T10:00:00+08:00",
+      "print_from": "2026-12-05",
+      "print_until": "2027-03-02",
+      "regions": [
+        "CN-EAST"
+      ],
+      "channels": [
+        "门店"
+      ],
+      "maximum_delta": 33,
+      "budget": 38,
+      "swatches": [
+        "#C8AD75",
+        "#376D80"
+      ]
+    },
+    "aliases": {
+      "谷物纹": [
+        "麦穗"
+      ]
+    },
+    "patterns": [
+      {
+        "id": "W-17",
+        "title": "浅金双穗",
+        "design_family": "F1",
+        "swatches": [
+          "#C5AF72",
+          "#386D7F"
+        ],
+        "price": 20,
+        "revision": 2,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-17",
+        "title": "待审局部套色",
+        "design_family": "F1",
+        "swatches": [
+          "#001122",
+          "#FFFFFF"
+        ],
+        "price": 16,
+        "revision": 3,
+        "listed": "2026-12-02T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-21",
+        "title": "春蓝散穗",
+        "design_family": "F2",
+        "swatches": [
+          "#B8A66B",
+          "#3E688D"
+        ],
+        "price": 21,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-22",
+        "title": "双穗旧构返描",
+        "design_family": "F1",
+        "swatches": [
+          "#C7AA76",
+          "#386C82"
+        ],
+        "price": 25,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": true,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-30",
+        "title": "织边重工麦穗",
+        "design_family": "F3",
+        "swatches": [
+          "#F74700",
+          "#772200"
+        ],
+        "price": 19,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-32",
+        "title": "低价徽标麦穗",
+        "design_family": "F4",
+        "swatches": [
+          "#C6B275",
+          "#2E688C"
+        ],
+        "price": 16,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      }
+    ],
+    "licenses": [
+      {
+        "key": "L208",
+        "pattern": "W-17",
+        "revision": 2,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L211",
+        "pattern": "W-21",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L259",
+        "pattern": "W-22",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L260",
+        "pattern": "W-30",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L266",
+        "pattern": "W-32",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "海外电商"
+        ],
+        "royalties": 2
+      }
+    ]
+  },
+  "edge": {
+    "name": "改为门店和直营电商联售",
+    "query": "麦穗",
+    "brief": {
+      "work_id": "PAT-9211",
+      "as_of": "2026-11-27T10:00:00+08:00",
+      "print_from": "2026-12-05",
+      "print_until": "2027-03-02",
+      "regions": [
+        "CN-EAST"
+      ],
+      "channels": [
+        "门店",
+        "直营电商"
+      ],
+      "maximum_delta": 33,
+      "budget": 38,
+      "swatches": [
+        "#C8AD75",
+        "#376D80"
+      ]
+    },
+    "aliases": {
+      "谷物纹": [
+        "麦穗"
+      ]
+    },
+    "patterns": [
+      {
+        "id": "W-17",
+        "title": "浅金双穗",
+        "design_family": "F1",
+        "swatches": [
+          "#C5AF72",
+          "#386D7F"
+        ],
+        "price": 20,
+        "revision": 2,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-17",
+        "title": "待审局部套色",
+        "design_family": "F1",
+        "swatches": [
+          "#001122",
+          "#FFFFFF"
+        ],
+        "price": 16,
+        "revision": 3,
+        "listed": "2026-12-02T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-21",
+        "title": "春蓝散穗",
+        "design_family": "F2",
+        "swatches": [
+          "#B8A66B",
+          "#3E688D"
+        ],
+        "price": 21,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-22",
+        "title": "双穗旧构返描",
+        "design_family": "F1",
+        "swatches": [
+          "#C7AA76",
+          "#386C82"
+        ],
+        "price": 25,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": true,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-30",
+        "title": "织边重工麦穗",
+        "design_family": "F3",
+        "swatches": [
+          "#F74700",
+          "#772200"
+        ],
+        "price": 19,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-32",
+        "title": "低价徽标麦穗",
+        "design_family": "F4",
+        "swatches": [
+          "#C6B275",
+          "#2E688C"
+        ],
+        "price": 16,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      }
+    ],
+    "licenses": [
+      {
+        "key": "L208",
+        "pattern": "W-17",
+        "revision": 2,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L211",
+        "pattern": "W-21",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L259",
+        "pattern": "W-22",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L260",
+        "pattern": "W-30",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L266",
+        "pattern": "W-32",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "海外电商"
+        ],
+        "royalties": 2
+      }
+    ]
+  },
+  "empty": {
+    "name": "未取得出口地区授权",
+    "query": "麦穗",
+    "brief": {
+      "work_id": "PAT-9211",
+      "as_of": "2026-11-27T10:00:00+08:00",
+      "print_from": "2026-12-05",
+      "print_until": "2027-03-02",
+      "regions": [
+        "EU-NORTH"
+      ],
+      "channels": [
+        "门店"
+      ],
+      "maximum_delta": 33,
+      "budget": 38,
+      "swatches": [
+        "#C8AD75",
+        "#376D80"
+      ]
+    },
+    "aliases": {
+      "谷物纹": [
+        "麦穗"
+      ]
+    },
+    "patterns": [
+      {
+        "id": "W-17",
+        "title": "浅金双穗",
+        "design_family": "F1",
+        "swatches": [
+          "#C5AF72",
+          "#386D7F"
+        ],
+        "price": 20,
+        "revision": 2,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-17",
+        "title": "待审局部套色",
+        "design_family": "F1",
+        "swatches": [
+          "#001122",
+          "#FFFFFF"
+        ],
+        "price": 16,
+        "revision": 3,
+        "listed": "2026-12-02T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-21",
+        "title": "春蓝散穗",
+        "design_family": "F2",
+        "swatches": [
+          "#B8A66B",
+          "#3E688D"
+        ],
+        "price": 21,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-22",
+        "title": "双穗旧构返描",
+        "design_family": "F1",
+        "swatches": [
+          "#C7AA76",
+          "#386C82"
+        ],
+        "price": 25,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": true,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-30",
+        "title": "织边重工麦穗",
+        "design_family": "F3",
+        "swatches": [
+          "#F74700",
+          "#772200"
+        ],
+        "price": 19,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      },
+      {
+        "id": "W-32",
+        "title": "低价徽标麦穗",
+        "design_family": "F4",
+        "swatches": [
+          "#C6B275",
+          "#2E688C"
+        ],
+        "price": 16,
+        "revision": 1,
+        "listed": "2026-08-12T09:00:00+08:00",
+        "approved": "2026-08-10T09:00:00+08:00",
+        "retired": false,
+        "tags": [
+          "秋冬"
+        ],
+        "keywords": [
+          "植物",
+          "麦穗",
+          "条纹"
+        ],
+        "description": "复古麦穗纹样",
+        "redrawing": false,
+        "origin": "自有图稿"
+      }
+    ],
+    "licenses": [
+      {
+        "key": "L208",
+        "pattern": "W-17",
+        "revision": 2,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L211",
+        "pattern": "W-21",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L259",
+        "pattern": "W-22",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L260",
+        "pattern": "W-30",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "门店",
+          "直营电商"
+        ],
+        "royalties": 2
+      },
+      {
+        "key": "L266",
+        "pattern": "W-32",
+        "revision": 1,
+        "signed": "2026-07-01T08:00:00+08:00",
+        "from_date": "2026-11-25",
+        "until_date": "2027-03-02",
+        "regions": [
+          "CN-EAST"
+        ],
+        "channels": [
+          "海外电商"
+        ],
+        "royalties": 2
+      }
+    ]
+  }
+}
